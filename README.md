@@ -1,2 +1,3 @@
 # Smart-dressing-recommendation-system-
-Frontend for smart dressing recommendation system 
+
+Smart Dressing Recommendation System is a user-friendly web application that assists individuals in selecting suitable outfits based on occasion, weather, and personal style preferences. Users provide inputs such as event type, current weather, and desired style, and the system generates personalized clothing recommendations using intelligent algorithms. The frontend features an interactive form for user input and a dynamic section for displaying outfit suggestions, enabling seamless and quick access to smart wardrobe advice
